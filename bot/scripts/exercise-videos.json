@@ -118,5 +118,503 @@
     "name_key": "ягодичныймостсоштангой",
     "name": "Ягодичный мост со штангой",
     "video_url": "https://www.youtube.com/watch?v=svKCmXU52MQ"
+  },
+  {
+    "id": "75f04834-697c-4bf7-be36-c80283a51e51",
+    "name_key": "становаятяга",
+    "name": "Становая тяга",
+    "video_url": "https://www.youtube.com/watch?v=VL5Ab0T07e4"
+  },
+  {
+    "id": "b5ed7750-2a09-479d-ad82-e8aa1d942bbe",
+    "name_key": "жимгантелейлежа",
+    "name": "Жим гантелей лёжа",
+    "video_url": "https://www.youtube.com/watch?v=VmB1G1K7v94"
+  },
+  {
+    "id": "db88f93d-d7d9-4055-be27-df208a64bc0b",
+    "name_key": "разводкагантелейлежа",
+    "name": "Разводка гантелей лёжа",
+    "video_url": "https://www.youtube.com/watch?v=QENKPHhQVi4"
+  },
+  {
+    "id": "64b328ae-e084-450d-91ec-17334ead5064",
+    "name_key": "выпадысгантелями",
+    "name": "Выпады с гантелями",
+    "video_url": "https://www.youtube.com/watch?v=_DLIS8SySzs"
+  },
+  {
+    "id": "e59e9085-8a6f-4c7c-8667-c0a206910688",
+    "name_key": "гоблетприседания",
+    "name": "Гоблет-приседания",
+    "video_url": "https://www.youtube.com/watch?v=MxsFDhcyFyE"
+  },
+  {
+    "id": "c9f331cf-92ec-46d4-814e-4017ab67a088",
+    "name_key": "велосипед",
+    "name": "Велосипед",
+    "video_url": "https://www.youtube.com/watch?v=FjdSJ-YrCcM"
+  },
+  {
+    "id": "04cde641-1d4f-492e-9bab-15ea1e333d96",
+    "name_key": "жимштангистоя",
+    "name": "Жим штанги стоя",
+    "video_url": "https://www.youtube.com/watch?v=GlyABLsPk-Q"
+  },
+  {
+    "id": "e631f544-15ba-42d3-9785-45319b67a265",
+    "name_key": "тягагоризонтальнаявтренажере",
+    "name": "Тяга горизонтальная в тренажёре",
+    "video_url": "https://www.youtube.com/watch?v=CsROhQ1onAg"
+  },
+  {
+    "id": "3f15eec2-594d-43c1-a268-1ba6f9a666a7",
+    "name_key": "жимногамивтренажере",
+    "name": "Жим ногами в тренажёре",
+    "video_url": "https://www.youtube.com/watch?v=cDGOn-yfKJA"
+  },
+  {
+    "id": "cc8dd2a6-41b3-4265-ae9a-80dcae5f0e99",
+    "name_key": "выпадыназадсгантелями",
+    "name": "Выпады назад с гантелями",
+    "video_url": "https://www.youtube.com/watch?v=RZKXLMxPF_I"
+  },
+  {
+    "id": "5b38fdb4-f4f1-4ec4-9387-eb6e6b29f657",
+    "name_key": "боковыевыпады",
+    "name": "Боковые выпады",
+    "video_url": "https://www.youtube.com/watch?v=qCA8E-dF8cI"
+  },
+  {
+    "id": "e35f8f47-8e80-491b-abd1-93b0ae7463f4",
+    "name_key": "сгибаниеруксгантелями",
+    "name": "Сгибание рук с гантелями",
+    "video_url": "https://www.youtube.com/watch?v=ykJmrZ5v0Oo"
+  },
+  {
+    "id": "8be1e370-2962-41f3-96ce-1472781caca9",
+    "name_key": "разгибаниерукисгантельюиззаголовы",
+    "name": "Разгибание руки с гантелью из-за головы",
+    "video_url": "https://www.youtube.com/watch?v=muTfQlepBHI"
+  },
+  {
+    "id": "b22de833-1526-46a8-98f1-02d56c5b62e8",
+    "name_key": "скручиваниялежа",
+    "name": "Скручивания лёжа",
+    "video_url": "https://www.youtube.com/watch?v=Xyd_fa5zoEU"
+  },
+  {
+    "id": "32cc8d17-dac7-459d-bc92-f2ce1badb8ac",
+    "name_key": "обратныескручивания",
+    "name": "Обратные скручивания",
+    "video_url": "https://www.youtube.com/watch?v=XY8KzdDcMFg"
+  },
+  {
+    "id": "c5d21f92-c450-418a-95d9-3f952d47baa3",
+    "name_key": "планканапрямыхруках",
+    "name": "Планка на прямых руках",
+    "video_url": "https://www.youtube.com/watch?v=MDxfAuBbHHA"
+  },
+  {
+    "id": "7450e45a-eecc-4894-b850-16fdf938e7c5",
+    "name_key": "отведениебедракабельрезинка",
+    "name": "Отведение бедра (кабель/резинка)",
+    "video_url": "https://www.youtube.com/watch?v=bGlm-qTnfTI"
+  },
+  {
+    "id": "87000926-4300-4db7-90c0-177aa050a56c",
+    "name_key": "степапсгантелями",
+    "name": "Степ-ап с гантелями",
+    "video_url": "https://www.youtube.com/watch?v=Knj89Gr_fMg"
+  },
+  {
+    "id": "6b671ad2-3025-41d4-98f9-4e2edd12fa0a",
+    "name_key": "боковыеподъемыгантелей",
+    "name": "Боковые подъёмы гантелей",
+    "video_url": "https://www.youtube.com/watch?v=-hyAJdSFzT4"
+  },
+  {
+    "id": "50e8efa5-07d3-4406-9ad6-de4ed8b707ce",
+    "name_key": "гребнойтренажер",
+    "name": "Гребной тренажёр",
+    "video_url": "https://www.youtube.com/watch?v=8Lgk5xD9x0w"
+  },
+  {
+    "id": "74fdd179-9c03-4379-9c48-6c9de404f161",
+    "name_key": "приведениебедра",
+    "name": "Приведение бедра",
+    "video_url": "https://www.youtube.com/watch?v=fpVHoidfg60"
+  },
+  {
+    "id": "df710191-7255-4f69-a965-548a9eb1589f",
+    "name_key": "подтягиваниявгравитроне",
+    "name": "Подтягивания в гравитроне",
+    "video_url": "https://www.youtube.com/watch?v=y00_rMYk1Oc"
+  },
+  {
+    "id": "1d0026e4-74b3-43b9-a9e4-71d93a71b02f",
+    "name_key": "тягагантеликпоясувупоре",
+    "name": "Тяга гантели к поясу в упоре",
+    "video_url": "https://www.youtube.com/watch?v=KRN38chlkds"
+  },
+  {
+    "id": "9e54efea-81a6-4c7c-9af8-1837935f0a21",
+    "name_key": "нордическиенаклоны",
+    "name": "Нордические наклоны",
+    "video_url": "https://www.youtube.com/watch?v=_e9vFU9-tkc"
+  },
+  {
+    "id": "3d1eb034-d0ca-4241-9d34-1181a0c17704",
+    "name_key": "подъемыноглежа",
+    "name": "Подъёмы ног лёжа",
+    "video_url": "https://www.youtube.com/watch?v=xJJu-WiROM8"
+  },
+  {
+    "id": "5a688c2f-3e30-4806-ac6e-da41ab2b1c5f",
+    "name_key": "разведениеруксрезинкой",
+    "name": "Разведение рук с резинкой",
+    "video_url": "https://www.youtube.com/watch?v=dBJzki-hKfo"
+  },
+  {
+    "id": "392cf667-9f8f-4ea5-872a-a41262fb6888",
+    "name_key": "боковыешагисрезинкой",
+    "name": "Боковые шаги с резинкой",
+    "video_url": "https://www.youtube.com/watch?v=PyReSJALJYY"
+  },
+  {
+    "id": "859409b0-1b8e-49d9-9834-984906f69fb0",
+    "name_key": "отведениеплечаназад",
+    "name": "Отведение плеча назад",
+    "video_url": "https://www.youtube.com/watch?v=d1QEddtoOq0"
+  },
+  {
+    "id": "78cfd93f-daf2-4749-b273-730ddf4f3a6a",
+    "name_key": "тягагантелейстоякгруди",
+    "name": "Тяга гантелей стоя к груди",
+    "video_url": "https://www.youtube.com/watch?v=SO_nHq52a8o"
+  },
+  {
+    "id": "a0b646a6-c8a1-44d8-b561-de9a3e890083",
+    "name_key": "казакприседания",
+    "name": "Казак-приседания",
+    "video_url": "https://www.youtube.com/watch?v=gfod3jiMgl4"
+  },
+  {
+    "id": "665711a7-d3a3-48ec-9a5e-ca130ae6be5c",
+    "name_key": "протяжкаижимвверходнойрукой",
+    "name": "Протяжка и жим вверх одной рукой",
+    "video_url": "https://www.youtube.com/watch?v=F40DZ7IgDrY"
+  },
+  {
+    "id": "c478214e-13f7-4f02-b9c8-f894054063f6",
+    "name_key": "тягагорилла",
+    "name": "Тяга горилла",
+    "video_url": "https://www.youtube.com/watch?v=AjTDEq2ZJts"
+  },
+  {
+    "id": "d1b7be52-fbc2-4304-88cb-04557ec6ceb5",
+    "name_key": "молоткисгантелями",
+    "name": "Молотки с гантелями",
+    "video_url": "https://www.youtube.com/watch?v=zC3nLlEvin4"
+  },
+  {
+    "id": "e1e5d1bf-35c0-4353-a2a3-eb1560dab2f1",
+    "name_key": "birddog",
+    "name": "Bird-dog",
+    "video_url": "https://www.youtube.com/watch?v=ZdAHe9_HeEw"
+  },
+  {
+    "id": "a96541cb-9a9f-4c07-8268-da0154c57f05",
+    "name_key": "сгибаниярукссупинацией",
+    "name": "Сгибания рук с супинацией",
+    "video_url": "https://www.youtube.com/watch?v=DgTlETfEuEU"
+  },
+  {
+    "id": "969fc726-c486-4f32-a37c-1db9c549aa2e",
+    "name_key": "ренегаттяга",
+    "name": "Ренегат-тяга",
+    "video_url": "https://www.youtube.com/watch?v=4qEIChzM4ZA"
+  },
+  {
+    "id": "80ee46a6-38ed-425c-bb7b-658f52b3b466",
+    "name_key": "разгибаниеголенисидятренажер",
+    "name": "Разгибание голени сидя (тренажёр)",
+    "video_url": "https://www.youtube.com/watch?v=o90ocSBDJis"
+  },
+  {
+    "id": "3751ce07-3e38-4f3a-8acf-590247253d84",
+    "name_key": "vскладки",
+    "name": "V-складки",
+    "video_url": "https://www.youtube.com/watch?v=ZJbfKMi6apA"
+  },
+  {
+    "id": "c04fd530-55a5-4fe6-89c6-f9967f45459b",
+    "name_key": "французскийжим",
+    "name": "Французский жим",
+    "video_url": "https://www.youtube.com/watch?v=S0fmDR60X-o"
+  },
+  {
+    "id": "ea1b0961-6854-4c24-8e29-c553751c73c6",
+    "name_key": "выпадывножницысгантелями",
+    "name": "Выпады в ножницы с гантелями",
+    "video_url": "https://www.youtube.com/watch?v=cc7BrPKgFB0"
+  },
+  {
+    "id": "1d2da1f7-e199-42c8-87f8-624568747ad1",
+    "name_key": "сгибаниеголенисидятренажер",
+    "name": "Сгибание голени сидя (тренажёр)",
+    "video_url": "https://www.youtube.com/watch?v=_2Kd0d-JEUM"
+  },
+  {
+    "id": "066bedda-6e86-4a20-8c6a-e36560d3bdf9",
+    "name_key": "лыжиskierg",
+    "name": "Лыжи (SkiErg)",
+    "video_url": "https://www.youtube.com/watch?v=B0lIgT5PHc8"
+  },
+  {
+    "id": "db3e62af-c806-4b78-a4ea-e3ba809eb06e",
+    "name_key": "вертикальнаятягаоднойрукой",
+    "name": "Вертикальная тяга одной рукой",
+    "video_url": "https://www.youtube.com/watch?v=3iTWghPtZSo"
+  },
+  {
+    "id": "808b0f81-7efc-4ab2-ba44-2cb0bc795e32",
+    "name_key": "жимвтренажереотгруди",
+    "name": "Жим в тренажёре от груди",
+    "video_url": "https://www.youtube.com/watch?v=P8Hx90LdGH4"
+  },
+  {
+    "id": "965359dd-d03a-4516-adc2-e42ffa282600",
+    "name_key": "powercleanтолчокштанги",
+    "name": "Power clean (подъем штанги)",
+    "video_url": "https://www.youtube.com/watch?v=E2z5zK5V-MM"
+  },
+  {
+    "id": "0ee1d38e-b687-4e0f-a9db-297a7ee676ad",
+    "name_key": "дьявольскийжим",
+    "name": "Дьявольский жим",
+    "video_url": "https://www.youtube.com/watch?v=qlSxJB5B7Kg"
+  },
+  {
+    "id": "471aa139-2363-4143-877b-550538594a3a",
+    "name_key": "толчокгантели",
+    "name": "Толчок гантели",
+    "video_url": "https://www.youtube.com/watch?v=mi0n10sj-ZI"
+  },
+  {
+    "id": "abc17cac-a1a5-4f02-a289-0d98158ea037",
+    "name_key": "wallball",
+    "name": "Wall Ball",
+    "video_url": "https://www.youtube.com/watch?v=FQllCjONm9U"
+  },
+  {
+    "id": "d3554b45-3426-4574-a7bb-687f5bf3304c",
+    "name_key": "запрыгиваниянатумбу",
+    "name": "Запрыгивания на тумбу",
+    "video_url": "https://www.youtube.com/watch?v=G-bxQY57mKc"
+  },
+  {
+    "id": "1568e6e6-237b-4805-b4e2-baf4c93339a4",
+    "name_key": "заножки",
+    "name": "Заножки",
+    "video_url": "https://www.youtube.com/watch?v=quIDO9QkuBQ"
+  },
+  {
+    "id": "fc405612-62bf-4083-9694-5eca55440df3",
+    "name_key": "жимгантелейсидя",
+    "name": "Жим гантелей сидя",
+    "video_url": "https://www.youtube.com/watch?v=lfb3ffbrd4Q"
+  },
+  {
+    "id": "08c78e91-98ae-4637-8365-6c02cb4cb1c0",
+    "name_key": "жимштангилежа",
+    "name": "Жим штанги лёжа",
+    "video_url": "https://www.youtube.com/watch?v=gRVjAtPip0Y"
+  },
+  {
+    "id": "d8432a05-db0d-4296-b567-0e737ad75d5d",
+    "name_key": "тягагантелейкпоясу",
+    "name": "Тяга гантелей к поясу",
+    "video_url": "https://www.youtube.com/watch?v=--gDUDFKx6Q"
+  },
+  {
+    "id": "a9267dd5-1579-4b0c-87d7-668791e1fcc7",
+    "name_key": "сгибанияezштангинабицепс",
+    "name": "Сгибания EZ-штанги на бицепс",
+    "video_url": "https://www.youtube.com/watch?v=zzQJmA2C9XY"
+  },
+  {
+    "id": "ce894fe0-6789-4cc7-8b02-5916ba6e5890",
+    "name_key": "тягасаней",
+    "name": "Тяга саней",
+    "video_url": "https://www.youtube.com/watch?v=NaQt6IYoAgw"
+  },
+  {
+    "id": "a2f697a5-eead-4266-b3c2-6a9c55d1d3f3",
+    "name_key": "ягодичныймостиксгантелью",
+    "name": "Ягодичный мостик с гантелью",
+    "video_url": "https://www.youtube.com/watch?v=V-Pk0ZfoszU"
+  },
+  {
+    "id": "b5e204c7-510c-40a6-a3f1-e47ea4b73ca7",
+    "name_key": "односторонняярумынскаятяга",
+    "name": "Односторонняя румынская тяга",
+    "video_url": "https://www.youtube.com/watch?v=Zfr6wizR8rs"
+  },
+  {
+    "id": "2ec66cb4-7a7e-4149-bca2-f122975a61fc",
+    "name_key": "сгибаниепредплечьяхваткисть",
+    "name": "Сгибание предплечья (хват/кисть)",
+    "video_url": "https://www.youtube.com/watch?v=ksfgK7DQnKc"
+  },
+  {
+    "id": "e93ecd5d-3816-46a9-b5cd-6a2ec0b2bcba",
+    "name_key": "ротационныйбросокмедбола",
+    "name": "Ротационный бросок медбола",
+    "video_url": "https://www.youtube.com/watch?v=o9BC7lgN1bo"
+  },
+  {
+    "id": "49d4b996-ddb7-440b-a6e2-301c94817176",
+    "name_key": "боковыезапрыгиванияприземления",
+    "name": "Боковые запрыгивания/приземления",
+    "video_url": "https://www.youtube.com/watch?v=kJqEVtWkYHo"
+  },
+  {
+    "id": "b26514ea-0d81-4cf4-a2a2-4adf3e859d36",
+    "name_key": "кабельротациятуловища",
+    "name": "Кабель-ротация туловища",
+    "video_url": "https://www.youtube.com/watch?v=nT0uOXOxWGA"
+  },
+  {
+    "id": "50dd0137-47dc-4857-884e-14bc9fa4dc88",
+    "name_key": "ракушкаclamshell",
+    "name": "Ракушка (clamshell)",
+    "video_url": "https://www.youtube.com/watch?v=39vuP5xozsI"
+  },
+  {
+    "id": "f50e5057-cfdb-4c11-9d1f-3f5a83815e55",
+    "name_key": "подъемносканасебяпередняябольшеберцовая",
+    "name": "Подъём носка на себя (передняя большеберцовая)",
+    "video_url": "https://www.youtube.com/watch?v=RXC7tE6IQcc"
+  },
+  {
+    "id": "a8fb64e0-7e1b-4237-8da3-fd2d59103e83",
+    "name_key": "отведениеплечанаружукабельлежа",
+    "name": "Отведение плеча наружу (кабель лёжа)",
+    "video_url": "https://www.youtube.com/watch?v=in4iQXEkRJ4"
+  },
+  {
+    "id": "bdc4a589-44ba-4863-9f09-dad07e5d5536",
+    "name_key": "deadbug",
+    "name": "Dead bug",
+    "video_url": "https://www.youtube.com/watch?v=lqnuY3wiBzA"
+  },
+  {
+    "id": "ae1a7aa3-09be-40c0-9477-1354dfbf4811",
+    "name_key": "отжиманияузкимхватом",
+    "name": "Отжимания узким хватом",
+    "video_url": "https://www.youtube.com/watch?v=G2mlaEfpEIM"
+  },
+  {
+    "id": "5de67338-0436-44d3-9d10-fca3ee18ac79",
+    "name_key": "отжиманиянабрусьях",
+    "name": "Отжимания на брусьях",
+    "video_url": "https://www.youtube.com/watch?v=wjUmnZH528Y"
+  },
+  {
+    "id": "0a0869de-2446-417c-b063-ab9ab3ea26f1",
+    "name_key": "планкакопенгагена",
+    "name": "Планка Копенгагена",
+    "video_url": "https://www.youtube.com/watch?v=YRRnnZsRs9U"
+  },
+  {
+    "id": "521d7bc4-48a5-486d-942c-b1012921a4f7",
+    "name_key": "тягаштангивнаклоне",
+    "name": "Тяга штанги в наклоне",
+    "video_url": "https://www.youtube.com/watch?v=G8l_8chR5BE"
+  },
+  {
+    "id": "e704cc41-02c3-493a-a8f8-0a72f8155387",
+    "name_key": "разгибаниянатрицепсблок",
+    "name": "Разгибания на трицепс (блок)",
+    "video_url": "https://www.youtube.com/watch?v=_w-HpW70nSQ"
+  },
+  {
+    "id": "c546ac1b-3a6d-4326-8d71-1489f1cd2348",
+    "name_key": "подъемынапрямыерукиизпланкиналоктях",
+    "name": "Подъёмы на прямые руки из планки на локтях",
+    "video_url": "https://www.youtube.com/watch?v=SUT3g0uED3I"
+  },
+  {
+    "id": "12cf66dd-0253-4acc-b058-2dd6e7534617",
+    "name_key": "отжимания",
+    "name": "Отжимания",
+    "video_url": "https://www.youtube.com/watch?v=-Mbr55h3BeQ"
+  },
+  {
+    "id": "e7b61fad-628c-4cb6-8f87-1a4a34e63e72",
+    "name_key": "брусьясвесом",
+    "name": "Брусья с весом",
+    "video_url": "https://www.youtube.com/watch?v=fPVCFcbk7Ow"
+  },
+  {
+    "id": "34aed918-5541-4280-b226-2b6a98024322",
+    "name_key": "эксцентрикаинверсииголеностопа",
+    "name": "Эксцентрика инверсии голеностопа",
+    "video_url": "https://www.youtube.com/watch?v=qJrDECvLK-Y"
+  },
+  {
+    "id": "64c0017a-1aa3-498e-a5eb-5ecaa20eb91f",
+    "name_key": "лопаточныйотжимscapularpushup",
+    "name": "Лопаточный отжим (scapular push-up)",
+    "video_url": "https://www.youtube.com/watch?v=LeMk15TN0No"
+  },
+  {
+    "id": "85335341-a1cb-44f7-a691-c59210168fb0",
+    "name_key": "барьерныевыпрыгивания",
+    "name": "Барьерные выпрыгивания",
+    "video_url": "https://www.youtube.com/watch?v=A45oAXsJr48"
+  },
+  {
+    "id": "d5f31b79-086f-41dc-bf3b-ac120b223bc7",
+    "name_key": "наружнаяротацияплечакабельстоя",
+    "name": "Наружная ротация плеча (кабель, стоя)",
+    "video_url": "https://www.youtube.com/watch?v=T_WCU7wjn4Y"
+  },
+  {
+    "id": "5258245f-76c8-49f5-ae4b-2aef0f54f27b",
+    "name_key": "ротациисрезинкой",
+    "name": "Ротации с резинкой",
+    "video_url": "https://www.youtube.com/watch?v=hf3WAC-N7ao"
+  },
+  {
+    "id": "f259a787-4bb6-4416-89a3-00561f365b66",
+    "name_key": "рывокгантели",
+    "name": "Рывок гантели",
+    "video_url": "https://www.youtube.com/watch?v=U48gSsH3LIk"
+  },
+  {
+    "id": "a0cd548d-5605-424f-bcee-0d6e2c7ac925",
+    "name_key": "пуловерсгантелью",
+    "name": "Пуловер с гантелью",
+    "video_url": "https://www.youtube.com/watch?v=Ydpy886udzo"
+  },
+  {
+    "id": "f0f9b5a7-5392-4b93-bfa5-dd9ec0382081",
+    "name_key": "толканиесаней",
+    "name": "Толкание саней",
+    "video_url": "https://www.youtube.com/watch?v=QaTrePoCT4g"
+  },
+  {
+    "id": "e81a20e3-24c9-4cea-a681-6d63106f1c63",
+    "name_key": "ягодичныймостиксрезинкой",
+    "name": "Ягодичный мостик с резинкой",
+    "video_url": "https://www.youtube.com/watch?v=4oRkPYWV0B8"
+  },
+  {
+    "id": "cfe13bfc-6669-4cbd-9f61-0d2355e5982d",
+    "name_key": "подъемногввисе",
+    "name": "Подъём ног в висе",
+    "video_url": "https://www.youtube.com/watch?v=Pr1ieGZ5atk"
   }
 ]

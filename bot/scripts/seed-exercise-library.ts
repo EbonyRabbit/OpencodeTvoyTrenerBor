@@ -155,7 +155,7 @@ const EXERCISES: SeedExercise[] = [
   },
   {
     name: "Планка",
-    aliases: ["Планка прямая", "Планка с отягощением", "Планка боковая", "Боковая планка", "Планка прямая и боковая", "Plank"],
+    aliases: ["Планка прямая", "Планка с отягощением", "Планка прямая и боковая", "Plank"],
     descriptionRu: "Статическое упражнение на глубокие мышцы кора.",
     descriptionEn: "Isometric core exercise.",
     techniqueRu: "Предплечья на полу, локти под плечами, корпус - прямая линия от стоп до головы. Пресс напряжён, ягодицы сжаты, не прогибайтесь в пояснице. Дышите ровно.",
@@ -256,7 +256,7 @@ const EXERCISES: SeedExercise[] = [
   },
   {
     name: "Ягодичный мостик с гантелью",
-    aliases: ["Ягодичный мост с гантелью на бёдрах", "Ягодичный мостик", "Glute Bridge", "Резинка - ягодичный мостик с разведением", "Ягодичный мост с отягощением"],
+    aliases: ["Ягодичный мост с гантелью на бёдрах", "Ягодичный мостик", "Glute Bridge", "Резинка - ягодичный мостик с разведением"],
     descriptionRu: "Целевая работа на ягодицы без нагрузки на поясницу.",
     descriptionEn: "Targeted glute work without lower back stress.",
     techniqueRu: "Лягте на спину, стопы на полу, гантель на бёдрах. Поднимайте таз до прямой линии корпус-бёдра, сжимая ягодицы вверху. Опускайте без касания пола.",
@@ -766,7 +766,7 @@ const EXERCISES: SeedExercise[] = [
   },
   {
     name: "Брусья с весом",
-    aliases: ["Брусья", "Отжимания на брусьях", "Dips", "Weighted Dips"],
+    aliases: ["Weighted Dips", "Dips с весом", "Отжимания на брусьях с весом"],
     descriptionRu: "Отжимания на брусьях с отягощением: грудь и трицепс.",
     descriptionEn: "Weighted dips: chest and triceps.",
     techniqueRu: "Мягкий хват, корпус чуть наклонён, локти назад-в стороны (не врозь широко). Опускайтесь до комфортной глубины и выжимайте без рывков.",
@@ -928,7 +928,6 @@ const EXERCISE_META: Record<string, { group: ExerciseGroup; equipment: string }>
   "Нордические наклоны": { group: "Ноги", equipment: "Без инвентаря" },
   "Обратные скручивания": { group: "Кор", equipment: "Без инвентаря" },
   "Односторонняя румынская тяга": { group: "Ягодицы", equipment: "Гантели" },
-  "Односторонняя румянская тяга": { group: "Ягодицы", equipment: "Гантели" },
   "Отведение бедра (кабель/резинка)": { group: "Ягодицы", equipment: "Блок/резинка" },
   "Отведение плеча назад": { group: "Плечи", equipment: "Резинка" },
   "Отведение плеча наружу (кабель лёжа)": { group: "Плечи", equipment: "Блок" },
@@ -1035,6 +1034,42 @@ function seedAliases(ex: SeedExercise): string[] {
   return Array.from(new Set([...ex.aliases, ...(EXTRA_ALIASES[ex.name] ?? [])]));
 }
 
+function assertSeedAliasesValid(): void {
+  const canonical = new Map<string, string>();
+  const owners = new Map<string, Set<string>>();
+  const problems: string[] = [];
+
+  for (const ex of EXERCISES) {
+    const key = normalizeExerciseName(ex.name);
+    const previous = canonical.get(key);
+    if (previous) problems.push(`канонический ключ ${key}: «${previous}» и «${ex.name}»`);
+    canonical.set(key, ex.name);
+
+    for (const alias of seedAliases(ex)) {
+      const aliasKey = normalizeExerciseName(alias);
+      if (!aliasKey) continue;
+      const ids = owners.get(aliasKey) ?? new Set<string>();
+      ids.add(ex.name);
+      owners.set(aliasKey, ids);
+    }
+  }
+
+  for (const [key, names] of owners) {
+    if (names.size > 1) {
+      problems.push(`алиас ${key} у нескольких упражнений: ${Array.from(names).join(" | ")}`);
+      continue;
+    }
+    const canonicalName = canonical.get(key);
+    if (canonicalName && !names.has(canonicalName)) {
+      problems.push(`алиас ${key} перекрывает каноническое «${canonicalName}»`);
+    }
+  }
+
+  if (problems.length > 0) {
+    console.error("Конфликты алиасов в seed:", problems.join("; "));
+    process.exit(1);
+  }
+}
 
 function isFilled(value: string | null | undefined): boolean {
   return Boolean(value && value.trim().length > 0);
@@ -1043,6 +1078,7 @@ function isFilled(value: string | null | undefined): boolean {
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 
 async function main(): Promise<void> {
+  assertSeedAliasesValid();
   const dryRun = process.argv.includes("--dry-run");
   const forceMeta = process.argv.includes("--force-meta");
   const missingMeta = EXERCISES.filter((ex) => !EXERCISE_META[ex.name]);

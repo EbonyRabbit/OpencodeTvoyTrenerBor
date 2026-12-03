@@ -34,7 +34,7 @@ type NewExercise = {
 const NEW_EXERCISES: NewExercise[] = [
   {
     name: "Односторонняя румынская тяга",
-    aliases: ["single leg RDL", "одноногая румынка"],
+    aliases: ["single leg RDL", "одноногая румынка", "Односторонняя румянская тяга"],
     descriptionRu: "Румынская тяга на одной ноге - задняя цепь и баланс.",
     techniqueRu: "Опора на одну ногу, наклон с прямой спиной, лёгкий вес, таз без ротации.",
     featuresRu: ["задняя цепь", "односторонняя сила", "баланс"],
@@ -78,7 +78,7 @@ const NEW_EXERCISES: NewExercise[] = [
   },
   {
     name: "Отведение плеча наружу (кабель лёжа)",
-    aliases: ["external rotation cable", "ER плеча"],
+    aliases: ["lying external rotation", "ER плеча лёжа", "Отведение плеча наружу кабель лежа"],
     descriptionRu: "Изолированная наружная ротация плеча лёжа для манжеты.",
     techniqueRu: "Лёжа на боку, локоть у корпуса, медленная наружная ротация предплечья вверх.",
     featuresRu: ["манжета", "ротаторы плеча"],

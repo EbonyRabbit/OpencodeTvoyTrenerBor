@@ -13,3 +13,4 @@ dist/
 .test-db.lock
 
 supabase/backup/
+bot/scripts/*-backup-*.json
